@@ -3,13 +3,6 @@
 -- PostgreSQL Queries | 15 Business Analytics Questions
 -- ============================================================
 
-SET search_path = public;
-
-
--- ════════════════════════════════════════════════════════════
--- SECTION A | BEGINNER (Q1 - Q5)
--- ════════════════════════════════════════════════════════════
-
 -- Q1. Find the top 5 cities by total number of customers.
 
 SELECT
@@ -68,11 +61,6 @@ FROM "products" pd
 INNER JOIN "categories" ct ON pd."category_id" = ct."category_id"
 ORDER BY pd."price" DESC
 LIMIT 10;
-
-
--- ════════════════════════════════════════════════════════════
--- SECTION B | INTERMEDIATE (Q6 - Q10)
--- ════════════════════════════════════════════════════════════
 
 -- Q6. Find the top 5 customers by total amount spent
 --     across all orders.
@@ -180,11 +168,6 @@ FROM "orders" od
 INNER JOIN "order_items" oi ON oi."order_id" = od."order_id"
 GROUP BY "Year","Month_no","Month_name"
 ORDER BY "Year","Month_no";
-
-
--- ════════════════════════════════════════════════════════════
--- SECTION C | ADVANCED (Q11 - Q15)
--- ════════════════════════════════════════════════════════════
 
 -- Q11. Find the top 3 best selling products per category
 --      by total quantity sold. Use window functions.
